@@ -12,10 +12,10 @@
 - 단점 : 비정상 샘플을 취득하는데 시간과 비용이 많이 든다. Class-Imbalance 문제를 해결해야 한다
 
 ## 2. Semi-supervised(One-Class) Anomaly Detection
--. Class-Imbalance가 매우 심한 경우 정상 데이터 만을 이용해서 모델을 학습함
--. 정상 샘플들을 둘러싸는 discriminative boundary를 설정하고 이 boundary를 최대한 좁혀 밖에 있는 샘플들을 모두 비정상으로 간주
--. 장점 : 정상 샘플만 있어도 학습이 가능함.
--. 단점 : Supervised Anomaly Detection과 비교하였을 때 상대적으로 양/불 판정 정확도가 떨어짐
+- Class-Imbalance가 매우 심한 경우 정상 데이터 만을 이용해서 모델을 학습함
+- 정상 샘플들을 둘러싸는 discriminative boundary를 설정하고 이 boundary를 최대한 좁혀 밖에 있는 샘플들을 모두 비정상으로 간주
+- 장점 : 정상 샘플만 있어도 학습이 가능함.
+- 단점 : Supervised Anomaly Detection과 비교하였을 때 상대적으로 양/불 판정 정확도가 떨어짐
 
 
 

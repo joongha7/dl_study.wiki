@@ -5,11 +5,11 @@
 
 # 학습 시 비정상 sample의 사용 여부 및 Label 유무에 따른 분류
 ## 1. Supervised Anomaly Detection
--. 학습 데이터 셋에 정상, 비정상 데이터와 레이블이 모두 존재하는 경우
--. 현장에서는 비정상 샘플의 발생 빈도가 현저히 적기 때문에 Class-Imbalance(불균형) 문제를 겪게 됨
--. 이러한 문제를 해결하기 위해 Data Augmentation, Loss function, batch sampling 등의 연구가 진행 중
--. 장점 : 양/불 판정 정확도가 높다
--. 단점 : 비정상 샘플을 취득하는데 시간과 비용이 많이 든다. Class-Imbalance 문제를 해결해야 한다
+- 학습 데이터 셋에 정상, 비정상 데이터와 레이블이 모두 존재하는 경우
+- 현장에서는 비정상 샘플의 발생 빈도가 현저히 적기 때문에 Class-Imbalance(불균형) 문제를 겪게 됨
+- 이러한 문제를 해결하기 위해 Data Augmentation, Loss function, batch sampling 등의 연구가 진행 중
+- 장점 : 양/불 판정 정확도가 높다
+- 단점 : 비정상 샘플을 취득하는데 시간과 비용이 많이 든다. Class-Imbalance 문제를 해결해야 한다
 
 ## 2. Semi-supervised(One-Class) Anomaly Detection
 -. Class-Imbalance가 매우 심한 경우 정상 데이터 만을 이용해서 모델을 학습함
